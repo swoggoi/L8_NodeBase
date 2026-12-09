@@ -1,0 +1,21 @@
+{
+  "name": "os",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node --env-file=.env.production index.js",
+    "start": "nodemon --env-file=.env.development index.js",
+    "deploy": "node --env-file=.env.domain index.js",
+    "dev": "nodemon --env-file=.env.development index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "nodemon": "^3.1.14"
+  }
+}
